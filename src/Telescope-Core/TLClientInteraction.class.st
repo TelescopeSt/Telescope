@@ -29,15 +29,17 @@ Class {
 
 { #category : 'accessing' }
 TLClientInteraction class >> nextId [
-	| result |
+
 	id ifNil: [ id := 0 ].
-	result := id.
 	id := id + 1.
 	^ id
 ]
 
 { #category : 'accessing' }
 TLClientInteraction >> eventType [
+
+	<ignoreUnusedVariables: #( fctName )>
+	"The variable fctName is only used by the extension methods of Telescope-Cytoscape."
 	^ eventType
 ]
 

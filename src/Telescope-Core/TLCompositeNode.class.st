@@ -108,16 +108,6 @@ TLCompositeNode >> childrenGroup: anObject [
 	childrenGroup := anObject
 ]
 
-{ #category : 'accessing' }
-TLCompositeNode >> childrenLayout [
-	^ self effectiveStyleSheet childrenLayout
-]
-
-{ #category : 'accessing' }
-TLCompositeNode >> childrenLayout: aLayout [
-	self styleSheet childrenLayout: aLayout
-]
-
 { #category : 'children' }
 TLCompositeNode >> childrenNodeCreationStrategy: aChildrenNodeCreationStrategy [
 	"we need to directly access the attribute to avoid nodes creation without strategy"

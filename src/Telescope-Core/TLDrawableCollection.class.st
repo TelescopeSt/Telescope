@@ -6,9 +6,6 @@ Class {
 	#superclass : 'OrderedCollection',
 	#traits : 'TTLConnectable - {#connectTo:. #connectIfNotTo:. #connectTo:entity:} + TTLDrawableCollection',
 	#classTraits : 'TTLConnectable classTrait + TTLDrawableCollection classTrait',
-	#instVars : [
-		'sortingStrategy'
-	],
 	#category : 'Telescope-Core-Model',
 	#package : 'Telescope-Core',
 	#tag : 'Model'
@@ -77,11 +74,6 @@ TLDrawableCollection >> nodesCollect: aBlock [
 TLDrawableCollection >> nodesDo: aBlock [
 	^ self
 		select: #isNode thenDo: aBlock
-]
-
-{ #category : 'removing' }
-TLDrawableCollection >> removeAllConnections [
-	self allNodesRecursivelyDo: #removeAllConnections
 ]
 
 { #category : 'style' }

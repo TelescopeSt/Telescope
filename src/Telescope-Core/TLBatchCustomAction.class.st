@@ -6,8 +6,7 @@ Class {
 	#superclass : 'Object',
 	#instVars : [
 		'block',
-		'drawablesGetter',
-		'aVisualization'
+		'drawablesGetter'
 	],
 	#category : 'Telescope-Core-Utils',
 	#package : 'Telescope-Core',

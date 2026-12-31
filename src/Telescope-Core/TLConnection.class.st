@@ -104,12 +104,6 @@ TLConnection >> removed [
 	self toNode: nil.
 ]
 
-{ #category : 'state' }
-TLConnection >> requireUpdate [
-	super requireUpdate.
-	"self shape updateWithDrawable: self"
-]
-
 { #category : 'accessing' }
 TLConnection >> toNode [
 	^ toNode
