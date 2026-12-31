@@ -107,7 +107,8 @@ TLDrawable >> generateWith: aGenerator [
 
 { #category : 'accessing' }
 TLDrawable >> generator [
-	^ generator ifNotNil: [ generator ] ifNil: [ self parent generator ]
+
+	^ generator ifNil: [ self parent generator ]
 ]
 
 { #category : 'accessing' }
