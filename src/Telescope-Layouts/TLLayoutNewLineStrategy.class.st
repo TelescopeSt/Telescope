@@ -4,8 +4,9 @@ I am the superclass for all strategies able to answer if a new line should be cr
 Class {
 	#name : 'TLLayoutNewLineStrategy',
 	#superclass : 'Object',
-	#category : 'Telescope-Layouts',
-	#package : 'Telescope-Layouts'
+	#category : 'Telescope-Layouts-Strategies',
+	#package : 'Telescope-Layouts',
+	#tag : 'Strategies'
 }
 
 { #category : 'preparation' }

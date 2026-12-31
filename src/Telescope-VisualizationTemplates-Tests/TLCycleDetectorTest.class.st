@@ -4,8 +4,9 @@ I test the detection of the nodes which are in a cycle of dependencies.
 Class {
 	#name : 'TLCycleDetectorTest',
 	#superclass : 'TestCase',
-	#category : 'Telescope-VisualizationTemplates-Tests',
-	#package : 'Telescope-VisualizationTemplates-Tests'
+	#category : 'Telescope-VisualizationTemplates-Tests-Algorithms',
+	#package : 'Telescope-VisualizationTemplates-Tests',
+	#tag : 'Algorithms'
 }
 
 { #category : 'helpers' }

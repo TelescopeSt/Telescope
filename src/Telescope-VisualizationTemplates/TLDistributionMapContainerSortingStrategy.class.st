@@ -10,8 +10,9 @@ Class {
 	#instVars : [
 		'innerEntitiesBlock'
 	],
-	#category : 'Telescope-VisualizationTemplates',
-	#package : 'Telescope-VisualizationTemplates'
+	#category : 'Telescope-VisualizationTemplates-Strategies',
+	#package : 'Telescope-VisualizationTemplates',
+	#tag : 'Strategies'
 }
 
 { #category : 'instance creation' }

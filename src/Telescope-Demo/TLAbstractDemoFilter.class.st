@@ -6,8 +6,9 @@ The demo browsers of the connectors, which are in other projects, list my subcla
 Class {
 	#name : 'TLAbstractDemoFilter',
 	#superclass : 'TLObject',
-	#category : 'Telescope-Demo',
-	#package : 'Telescope-Demo'
+	#category : 'Telescope-Demo-Filters',
+	#package : 'Telescope-Demo',
+	#tag : 'Filters'
 }
 
 { #category : 'accessing' }

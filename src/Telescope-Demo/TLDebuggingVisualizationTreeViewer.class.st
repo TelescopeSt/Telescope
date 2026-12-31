@@ -7,8 +7,9 @@ Class {
 	#instVars : [
 		'anotherVisualization'
 	],
-	#category : 'Telescope-Demo',
-	#package : 'Telescope-Demo'
+	#category : 'Telescope-Demo-Demos',
+	#package : 'Telescope-Demo',
+	#tag : 'Demos'
 }
 
 { #category : 'instance creation' }

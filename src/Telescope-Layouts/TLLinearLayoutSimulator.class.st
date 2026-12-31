@@ -7,8 +7,9 @@ Class {
 	#instVars : [
 		'totalDimension'
 	],
-	#category : 'Telescope-Layouts',
-	#package : 'Telescope-Layouts'
+	#category : 'Telescope-Layouts-Layouts',
+	#package : 'Telescope-Layouts',
+	#tag : 'Layouts'
 }
 
 { #category : 'initialization' }

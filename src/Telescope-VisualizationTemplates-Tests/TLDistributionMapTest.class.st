@@ -4,8 +4,9 @@ Class {
 	#instVars : [
 		'visu'
 	],
-	#category : 'Telescope-VisualizationTemplates-Tests',
-	#package : 'Telescope-VisualizationTemplates-Tests'
+	#category : 'Telescope-VisualizationTemplates-Tests-Visualizations',
+	#package : 'Telescope-VisualizationTemplates-Tests',
+	#tag : 'Visualizations'
 }
 
 { #category : 'running' }

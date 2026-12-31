@@ -1,8 +1,9 @@
 Class {
 	#name : 'TLPositionTest',
 	#superclass : 'TestCase',
-	#category : 'Telescope-Core-Tests',
-	#package : 'Telescope-Core-Tests'
+	#category : 'Telescope-Core-Tests-Style',
+	#package : 'Telescope-Core-Tests',
+	#tag : 'Style'
 }
 
 { #category : 'tests' }

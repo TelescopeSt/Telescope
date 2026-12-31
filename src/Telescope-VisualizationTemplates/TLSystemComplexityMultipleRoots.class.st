@@ -12,8 +12,9 @@ Class {
 		'heightBlock',
 		'backgroundColorBlock'
 	],
-	#category : 'Telescope-VisualizationTemplates',
-	#package : 'Telescope-VisualizationTemplates'
+	#category : 'Telescope-VisualizationTemplates-Visualizations',
+	#package : 'Telescope-VisualizationTemplates',
+	#tag : 'Visualizations'
 }
 
 { #category : 'accessing' }

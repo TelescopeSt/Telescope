@@ -4,6 +4,7 @@ I am a placeholder for a layout that places a tree on circles. I define nothing 
 Class {
 	#name : 'TLCircularTreeLayout',
 	#superclass : 'TLTreeLayout',
-	#category : 'Telescope-Layouts',
-	#package : 'Telescope-Layouts'
+	#category : 'Telescope-Layouts-Layouts',
+	#package : 'Telescope-Layouts',
+	#tag : 'Layouts'
 }

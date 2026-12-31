@@ -4,8 +4,9 @@ Class {
 	#instVars : [
 		'layout'
 	],
-	#category : 'Telescope-Layouts-Tests',
-	#package : 'Telescope-Layouts-Tests'
+	#category : 'Telescope-Layouts-Tests-Layouts',
+	#package : 'Telescope-Layouts-Tests',
+	#tag : 'Layouts'
 }
 
 { #category : 'running' }

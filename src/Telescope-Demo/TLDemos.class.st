@@ -5,8 +5,9 @@ A TLDemos class is a class regrouping all the demos of Telescope on the class si
 Class {
 	#name : 'TLDemos',
 	#superclass : 'TLObject',
-	#category : 'Telescope-Demo',
-	#package : 'Telescope-Demo'
+	#category : 'Telescope-Demo-Demos',
+	#package : 'Telescope-Demo',
+	#tag : 'Demos'
 }
 
 { #category : 'accessing' }
