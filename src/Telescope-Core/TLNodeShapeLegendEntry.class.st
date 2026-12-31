@@ -1,3 +1,6 @@
+"
+I am a dynamic legend entry to describe the shapes of the nodes. I am created by `TLLegend>>#nodeShapeDescription:forNodes:`.
+"
 Class {
 	#name : 'TLNodeShapeLegendEntry',
 	#superclass : 'TLDynamicLegendEntry',
@@ -6,7 +9,7 @@ Class {
 	#tag : 'Model-Legend'
 }
 
-{ #category : 'generation' }
+{ #category : 'private-connector' }
 TLNodeShapeLegendEntry >> generateWith: aTLCytoscapeConnector [
 	^ aTLCytoscapeConnector generateNodeShapeLegendEntry: self
 ]

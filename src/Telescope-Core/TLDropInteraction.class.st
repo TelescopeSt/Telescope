@@ -24,7 +24,7 @@ TLDropInteraction >> isDrop [
 	^ true
 ]
 
-{ #category : 'private' }
+{ #category : 'accessing' }
 TLDropInteraction >> kind [
 	^ #drop
 ]

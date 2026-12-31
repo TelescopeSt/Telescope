@@ -23,7 +23,7 @@ Class {
 	#package : 'Telescope-VisualizationTemplates'
 }
 
-{ #category : 'creation' }
+{ #category : 'instance creation' }
 TLTreeExplorer class >> root: aRootEntity expandProperty: expandPropertyBlockOrSelector [
 	^ self new
 		root: aRootEntity;

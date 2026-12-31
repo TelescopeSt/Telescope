@@ -4,7 +4,7 @@ This visualization shows entities and their dependencies and identifies and hand
 Properties to set:
 - #entities: list of entities to show
 - #property: block to compute the dependencies of each entity
-- #WidthBlock: / #heightBlock: block to compute the width/height of each entity displayed
+- #widthBlock: / #heightBlock: block to compute the width/height of each entity displayed
 "
 Class {
 	#name : 'TLCycleDependencies',
@@ -55,7 +55,7 @@ TLCycleDependencies >> defaultColorForNode: aNode [
 	^ Color white
 ]
 
-{ #category : 'accessing' }
+{ #category : 'default' }
 TLCycleDependencies >> defaultTitle [
 	^ 'Cycle Dependencies'
 ]
@@ -66,7 +66,7 @@ TLCycleDependencies >> edgeColor [
 	^ Color veryLightGray
 ]
 
-{ #category : 'accessing' }
+{ #category : 'entities' }
 TLCycleDependencies >> entities [
 	^ entities
 ]

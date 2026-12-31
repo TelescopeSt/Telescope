@@ -38,7 +38,7 @@ TLSystemComplexityMultipleRoots >> buildVisualization [
 	self > #default layout: (TLTreeLayout angle: 180)
 ]
 
-{ #category : 'accessing' }
+{ #category : 'default' }
 TLSystemComplexityMultipleRoots >> defaultTitle [
 	^ 'System Complexity'
 ]

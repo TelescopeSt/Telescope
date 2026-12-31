@@ -15,7 +15,7 @@ TLDoubleClickInteraction >> generateWith: aTLConnector on: aTLDrawable targeting
 	aTLConnector generateDoubleClickInteraction: self onDrawable: aTLDrawable targetingDrawable: aTargetDrawable
 ]
 
-{ #category : 'accessor' }
+{ #category : 'accessing' }
 TLDoubleClickInteraction >> kind [
 	^ #doubleclick
 ]

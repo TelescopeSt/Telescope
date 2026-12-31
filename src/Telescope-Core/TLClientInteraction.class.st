@@ -1,3 +1,17 @@
+"
+I am an interaction handled on the client side, by the web browser that displays the visualization. I am created by a `TLClientAction` and need a connector for the web.
+
+## Variables
+
+### Instance variables
+
+- **eventType** (`TLClientEvent`): the event of the browser that triggers the action. Its class is defined by the Cytoscape connector.
+- **fctName** (`String`): the name of the function generated for the script. It is set and used by the extension methods of the Cytoscape connector.
+
+### Class instance variables
+
+- **id** (`Integer`): the last number given by `#nextId`.
+"
 Class {
 	#name : 'TLClientInteraction',
 	#superclass : 'TLInteraction',
@@ -42,7 +56,7 @@ TLClientInteraction >> isClientSide [
 	^ true
 ]
 
-{ #category : 'private' }
+{ #category : 'accessing' }
 TLClientInteraction >> kind [
 	^ #client
 ]

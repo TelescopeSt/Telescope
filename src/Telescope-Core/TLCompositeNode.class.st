@@ -1,33 +1,13 @@
 "
 A TLCompositeNode is a node that contains other nodes. It is usefull to represent for example a Class and all its functions for example.
 
+## Variables
 
-Instance Variables
-	childrenConnectingProperty:		<Object>
-	childrenLayout:		<Object>
-	childrenNodeBuilder:		<Object>
-	childrenNodes:		<Object>
-	expanded:		<Object>
-	property:		<Object>
+### Instance variables
 
-childrenConnectingProperty
-	- xxxxx
-
-childrenLayout
-	- xxxxx
-
-childrenNodeBuilder
-	- xxxxx
-
-childrenNodes
-	- xxxxx
-
-expanded
-	- xxxxx
-
-property
-	- xxxxx
-
+- **childrenGenerated** (`Boolean`): true once the nodes of the children were created from the children property. It is set lazily.
+- **childrenGroup** (`TLEntitiesGroup`): the group that holds the children nodes, with their layout and their node creation strategy.
+- **childrenProperty** (`Symbol` or `BlockClosure`): the property that answers the entities of the children from my entity.
 "
 Class {
 	#name : 'TLCompositeNode',

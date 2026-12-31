@@ -37,7 +37,7 @@ TLPackageHierarchy >> buildVisualization [
 				yourself)
 ]
 
-{ #category : 'accessing' }
+{ #category : 'entities' }
 TLPackageHierarchy >> entities [
 	^ entities
 ]

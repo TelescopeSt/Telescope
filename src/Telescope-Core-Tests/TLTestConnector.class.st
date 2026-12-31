@@ -112,7 +112,7 @@ TLTestConnector >> nodesShapesAvailableForConnector [
 	^ TLSimpleShape allSubclasses
 ]
 
-{ #category : 'placing' }
+{ #category : 'layout' }
 TLTestConnector >> placeElement: anAssociation correspondingToTrigger: aTLShapeTrigger relativeToDrawable: aTLSimpleNode [ 
 	
 ]

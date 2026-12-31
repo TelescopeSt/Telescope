@@ -19,7 +19,7 @@ TLNodeMovedInteraction >> generateWith: aTLConnector on: aTLDrawable targeting: 
 	aTLConnector generateMovedInteraction: self onDrawable: aTLDrawable targetingDrawable: aTargetDrawable
 ]
 
-{ #category : 'private' }
+{ #category : 'accessing' }
 TLNodeMovedInteraction >> kind [
 	^ 'nodeMoved'
 ]

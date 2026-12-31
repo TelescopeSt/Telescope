@@ -59,7 +59,7 @@ TLShapeTrigger >> entity [
 	^ nil
 ]
 
-{ #category : 'generation' }
+{ #category : 'private-connector' }
 TLShapeTrigger >> generateWith: aConnector [
 	| generated |
 	generated := aConnector generateTrigger: self.
@@ -127,7 +127,7 @@ TLShapeTrigger >> shapeInteraction: anObject [
 	shapeInteraction := anObject
 ]
 
-{ #category : 'generation' }
+{ #category : 'private-connector' }
 TLShapeTrigger >> updateWith: aConnector [
 	aConnector updateShapeTrigger: self
 ]

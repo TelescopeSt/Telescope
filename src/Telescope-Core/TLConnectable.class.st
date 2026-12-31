@@ -1,12 +1,5 @@
 "
 A TLConnectable is an abstract class for connectable entities.
-
-Instance Variables
-	edgeBuilder:		<Object>
-
-edgeBuilder
-	- xxxxx
-
 "
 Class {
 	#name : 'TLConnectable',
@@ -53,7 +46,7 @@ TLConnectable >> removeAllConnections [
 	self allConnections do: #removed
 ]
 
-{ #category : 'accessing' }
+{ #category : 'actions' }
 TLConnectable >> removed [
 	self removeAllConnections.
 	super removed

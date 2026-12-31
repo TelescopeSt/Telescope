@@ -1,3 +1,6 @@
+"
+I am the filter of the demos about layouts.
+"
 Class {
 	#name : 'TLLayoutDemoFilter',
 	#superclass : 'TLAbstractDemoFilter',

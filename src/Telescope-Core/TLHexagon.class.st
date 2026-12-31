@@ -10,7 +10,7 @@ Class {
 	#tag : 'Shape'
 }
 
-{ #category : 'instance creation' }
+{ #category : 'accessing' }
 TLHexagon class >> polygonPoints [
 	^ self regularPolygonePointsOfSize: 6
 ]

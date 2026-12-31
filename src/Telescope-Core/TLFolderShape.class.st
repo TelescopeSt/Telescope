@@ -9,7 +9,7 @@ Class {
 	#tag : 'Shape'
 }
 
-{ #category : 'instance creation' }
+{ #category : 'accessing' }
 TLFolderShape class >> polygonPoints [
 	^ {(-1 @ 0.6).
 	(-0.8 @ 0.9).

@@ -9,7 +9,7 @@ Class {
 	#tag : 'Shape'
 }
 
-{ #category : 'instance creation' }
+{ #category : 'accessing' }
 TLArrow class >> polygonPoints [
 	"A triangle whose base is curved inwards"
 

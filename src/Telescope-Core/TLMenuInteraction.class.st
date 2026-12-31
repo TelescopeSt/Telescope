@@ -34,7 +34,7 @@ TLMenuInteraction >> isMultiChoiceMenu [
 	^ false
 ]
 
-{ #category : 'accessor' }
+{ #category : 'accessing' }
 TLMenuInteraction >> kind [
 	^ #menu
 ]

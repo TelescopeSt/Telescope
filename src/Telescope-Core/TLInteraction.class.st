@@ -44,12 +44,12 @@ TLInteraction >> condition: anObject [
 	self action condition: anObject
 ]
 
-{ #category : 'accessor' }
+{ #category : 'accessing' }
 TLInteraction >> container [
 	^ container
 ]
 
-{ #category : 'accessor' }
+{ #category : 'accessing' }
 TLInteraction >> container: aTLDrawable [ 
 	container:= aTLDrawable
 ]
@@ -100,7 +100,7 @@ TLInteraction >> isMouseOver [
 	^ false
 ]
 
-{ #category : 'private' }
+{ #category : 'accessing' }
 TLInteraction >> kind [
 	^ self subclassResponsibility 
 ]
@@ -130,7 +130,7 @@ TLInteraction >> reverseActionOn: something [
 	self action reverseActionOn: something
 ]
 
-{ #category : 'private' }
+{ #category : 'accessing' }
 TLInteraction >> reverseKind [
 	^ self kind
 ]

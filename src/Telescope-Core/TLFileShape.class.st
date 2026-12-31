@@ -9,7 +9,7 @@ Class {
 	#tag : 'Shape'
 }
 
-{ #category : 'instance creation' }
+{ #category : 'accessing' }
 TLFileShape class >> polygonPoints [
 	^ {(-1 @ 1).
 	(0.3 @ 1).

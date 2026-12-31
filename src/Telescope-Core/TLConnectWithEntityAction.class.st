@@ -1,5 +1,5 @@
 "
-TLConnectionectAction is an action that create TLConnectionWithEntity from the receiver to an other node
+A TLConnectWithEntityAction is an action that create TLConnectionWithEntity from the receiver to an other node
 "
 Class {
 	#name : 'TLConnectWithEntityAction',
@@ -12,7 +12,7 @@ Class {
 	#tag : 'Actions'
 }
 
-{ #category : 'as yet unclassified' }
+{ #category : 'instance creation' }
 TLConnectWithEntityAction class >> connectionProperty: aConnectionBlockOrProperty property: aBlockOrProperty [
 	^ self new
 		connectionProperty: aConnectionBlockOrProperty;
@@ -20,7 +20,7 @@ TLConnectWithEntityAction class >> connectionProperty: aConnectionBlockOrPropert
 		yourself
 ]
 
-{ #category : 'as yet unclassified' }
+{ #category : 'instance creation' }
 TLConnectWithEntityAction class >> connectionProperty: aConnectionBlockOrProperty property: aBlockOrProperty context: aTLGroup [
 	^ (self
 		connectionProperty: aConnectionBlockOrProperty

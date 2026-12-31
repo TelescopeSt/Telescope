@@ -101,7 +101,7 @@ TLLegend >> descriptionForWidth: aDescription [
 	self addLegendEntry: (TLWidthLegendEntry description: aDescription)
 ]
 
-{ #category : 'generation' }
+{ #category : 'private-connector' }
 TLLegend >> generateWith: aTLCytoscapeConnector [ 
 	^ aTLCytoscapeConnector generateLegend: self
 ]
@@ -133,7 +133,7 @@ TLLegend >> parent: aTLVisualization [
 	parent := aTLVisualization
 ]
 
-{ #category : 'generation' }
+{ #category : 'private-connector' }
 TLLegend >> removeWith: aTLConnector [
 	aTLConnector removeLegend: self
 ]
@@ -143,7 +143,7 @@ TLLegend >> requireUpdate [
 	self isUpdateRequired: true.
 ]
 
-{ #category : 'generation' }
+{ #category : 'private-connector' }
 TLLegend >> updateWith: aConnector [
 	aConnector updateLegend: self
 ]

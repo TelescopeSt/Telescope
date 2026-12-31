@@ -1,5 +1,5 @@
 "
-A TTLConnectable is a trait that define API to connect TLEntities together.
+A TTLConnectable is a trait that define API to connect drawables together.
 
 "
 Trait {

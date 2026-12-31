@@ -1,5 +1,5 @@
 "
-A TLMultiChoiceMenuInteraction is an interaction that is accessible from a menu entry that will provide a submenu proposing choices for the action. It requires a specific action (TLMultiChoiceAction) that will be triggered will the drawable and the choice.
+A TLMultiChoiceMenuInteraction is an interaction that is accessible from a menu entry that will provide a submenu proposing choices for the action. It requires a specific action (a TLActionWithParameter, such as TLCustomWithParameterAction) that will be triggered will the drawable and the choice.
 "
 Class {
 	#name : 'TLMultiChoiceMenuInteraction',

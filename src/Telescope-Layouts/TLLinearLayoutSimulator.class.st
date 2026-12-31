@@ -11,7 +11,7 @@ Class {
 	#package : 'Telescope-Layouts'
 }
 
-{ #category : 'accessing' }
+{ #category : 'initialization' }
 TLLinearLayoutSimulator >> initialize [
 	super initialize.
 	self totalDimension: 0@0

@@ -10,7 +10,7 @@ Class {
 	#tag : 'Shape'
 }
 
-{ #category : 'instance creation' }
+{ #category : 'accessing' }
 TLOctagon class >> polygonPoints [
 	^ self regularPolygonePointsOfSize: 8
 ]

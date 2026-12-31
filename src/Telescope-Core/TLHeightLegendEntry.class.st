@@ -9,7 +9,7 @@ Class {
 	#tag : 'Model-Legend'
 }
 
-{ #category : 'generation' }
+{ #category : 'private-connector' }
 TLHeightLegendEntry >> generateWith: aTLCytoscapeConnector [ 
 	^ aTLCytoscapeConnector generateTLHeightLegendEntry: self
 ]

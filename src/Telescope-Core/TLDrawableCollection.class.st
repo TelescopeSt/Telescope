@@ -1,5 +1,5 @@
 "
-A TLNodeCollection is a collection of drawable that provides in addition to the usual Collection API, all the telescope API about connecting...
+A TLDrawableCollection is a collection of drawable that provides in addition to the usual Collection API, all the telescope API about connecting...
 "
 Class {
 	#name : 'TLDrawableCollection',

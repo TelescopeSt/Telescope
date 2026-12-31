@@ -15,7 +15,7 @@ TLRightClickInteraction >> generateWith: aTLConnector on: aTLDrawable targeting:
 	aTLConnector generateRightClickInteraction: self onDrawable: aTLDrawable targetingDrawable: aTargetDrawable
 ]
 
-{ #category : 'accessor' }
+{ #category : 'accessing' }
 TLRightClickInteraction >> kind [
 	^ #rightClick
 ]

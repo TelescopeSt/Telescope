@@ -1,3 +1,12 @@
+"
+I am a static legend entry to describe the connections that use a style sheet. I am created by `TLLegend>>#description:forConnectionStyle:`.
+
+## Variables
+
+### Instance variables
+
+- **icon** (`String`): an optional icon that represents the style in the legend.
+"
 Class {
 	#name : 'TLStyleSheetLegendEntry',
 	#superclass : 'TLStaticLegendEntry',
@@ -24,17 +33,17 @@ TLStyleSheetLegendEntry class >> description: aDescription styleSheet: aStyleShe
 		yourself
 ]
 
-{ #category : 'generation' }
+{ #category : 'private-connector' }
 TLStyleSheetLegendEntry >> generateWith: aTLCytoscapeConnector [ 
 	^ aTLCytoscapeConnector  generateTLStyleSheetLegendEntry: self
 ]
 
-{ #category : 'generation' }
+{ #category : 'accessing' }
 TLStyleSheetLegendEntry >> icon [
   ^icon
 ]
 
-{ #category : 'generation' }
+{ #category : 'accessing' }
 TLStyleSheetLegendEntry >> icon:aString [
   icon:=aString
 ]

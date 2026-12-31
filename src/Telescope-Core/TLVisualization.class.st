@@ -3,16 +3,14 @@ A TLVisualization is the superclass for all Telescope Visualization.
 
 A visualization is a group of drawables able to open and display its content.
 
-Instance Variables
-	connections:		<Object>
-	title:		<Object>
+## Variables
 
-connections
-	- xxxxx
+### Instance variables
 
-title
-	- xxxxx
-
+- **legend** (`TLLegend`): the legend displayed with me.
+- **openingDimension** (`Point`): the size of the window in which I open.
+- **shouldReplaceCameraWhenUpdating** (`Boolean`): true when the connector must place the camera again after an update.
+- **title** (`String`): the title of the window. It is computed from `#defaultTitle` when nobody sets it.
 "
 Class {
 	#name : 'TLVisualization',
@@ -104,7 +102,7 @@ TLVisualization >> generator [
 	^ generator
 ]
 
-{ #category : 'private-connector' }
+{ #category : 'testing' }
 TLVisualization >> hasBeenGenerated [
 	^ self state at: #hasBeenGenerated ifAbsentPut: [ false ]
 ]

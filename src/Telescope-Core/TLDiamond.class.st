@@ -10,7 +10,7 @@ Class {
 	#tag : 'Shape'
 }
 
-{ #category : 'instance creation' }
+{ #category : 'accessing' }
 TLDiamond class >> polygonPoints [
 	^ {(0 @ 1).
 	(1 @ 0).

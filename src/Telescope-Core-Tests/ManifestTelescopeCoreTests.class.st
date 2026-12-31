@@ -1,5 +1,5 @@
 "
-I store metadata for this package. These meta data are used by other tools such as the SmalllintManifestChecker and the critics Browser
+I hold the tests of `Telescope-Core`. `TLTestConnector` is a connector that displays nothing, and the subclasses of `TLWithTestConnectorTest` use it to test the generation of a visualization without a visualization framework.
 "
 Class {
 	#name : 'ManifestTelescopeCoreTests',

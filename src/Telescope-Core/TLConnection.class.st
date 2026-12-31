@@ -59,7 +59,7 @@ TLConnection >> fromNode: aNode [
 	fromNode := aNode
 ]
 
-{ #category : 'generation' }
+{ #category : 'private-connector' }
 TLConnection >> generateWith: aTLGenerator [
 	^ aTLGenerator generateConnection: self 
 ]
@@ -69,7 +69,7 @@ TLConnection >> isConnection [
 	^ true
 ]
 
-{ #category : 'generation' }
+{ #category : 'testing' }
 TLConnection >> isVisible [
 	^ (super isVisible and: [  self fromNode isVisible]) and: [ self toNode isVisible ]
 ]
@@ -90,12 +90,12 @@ TLConnection >> printOn: aStream [
 	aStream << ')'
 ]
 
-{ #category : 'generation' }
+{ #category : 'private-connector' }
 TLConnection >> removeWith: aTLConnector [
 	aTLConnector removeConnection: self
 ]
 
-{ #category : 'accessing' }
+{ #category : 'actions' }
 TLConnection >> removed [
 	super removed.
 	self fromNode removeOutgoingConnection: self.
@@ -121,7 +121,7 @@ TLConnection >> toNode: aNode [
 	toNode := aNode
 ]
 
-{ #category : 'generation' }
+{ #category : 'private-connector' }
 TLConnection >> updateWith: aGenerator [
 	aGenerator updateConnection: self
 ]

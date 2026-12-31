@@ -10,7 +10,7 @@ Class {
 	#tag : 'Style'
 }
 
-{ #category : 'initialize-release' }
+{ #category : 'initialization' }
 TLStyleSheet class >> default [
 	| defaultStyleSheet |
 	defaultStyleSheet := self new
@@ -43,7 +43,7 @@ TLStyleSheet class >> default [
 	^ defaultStyleSheet
 ]
 
-{ #category : 'initialize-release' }
+{ #category : 'initialization' }
 TLStyleSheet class >> defaultLabelSize [
 	^ 14
 ]

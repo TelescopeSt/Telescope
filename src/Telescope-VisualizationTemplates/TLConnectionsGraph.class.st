@@ -19,7 +19,7 @@ Class {
 	#package : 'Telescope-VisualizationTemplates'
 }
 
-{ #category : 'instance-creation' }
+{ #category : 'instance creation' }
 TLConnectionsGraph class >> root: aRootElement elements: aCollection flowDirection: aSymbol [
 	^ self new rootElement: aRootElement; elements: aCollection; rootLeftMost: aSymbol
 ]

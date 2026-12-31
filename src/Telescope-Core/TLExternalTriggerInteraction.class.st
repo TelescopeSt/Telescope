@@ -16,7 +16,7 @@ Class {
 	#tag : 'Interactions'
 }
 
-{ #category : 'initialization' }
+{ #category : 'class initialization' }
 TLExternalTriggerInteraction class >> initialize [
 	lastId := 0
 ]
@@ -42,12 +42,12 @@ TLExternalTriggerInteraction >> initialize [
 	self inherited: true
 ]
 
-{ #category : 'accessor' }
+{ #category : 'accessing' }
 TLExternalTriggerInteraction >> kind [
 	^ #externalTrigger
 ]
 
-{ #category : 'accessor' }
+{ #category : 'accessing' }
 TLExternalTriggerInteraction >> triggerId [
 	^ id ifNil: [ id := self class nextId ]
 ]

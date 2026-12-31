@@ -1,12 +1,14 @@
 "
 A TLEntitiesGroup is a group of entities that can receive interactions, layout...
 
-Instance Variables
-	entities:		<Object>
+## Variables
 
-entities
-	- xxxxx
+### Instance variables
 
+- **nodeCreationStrategy** (`TLNodeCreationStrategy`): creates the nodes of the entities added to me. When it is `nil`, I use the one of my parent.
+- **sortingStrategy** (`TLSortingStrategy`): the order of my drawables. By default I keep the order in which they are added.
+- **subGroupsDictionary** (`Dictionary of Symbol to TLEntitiesGroup`): my sub groups by name, created when they are asked with `#>`.
+- **telescopeEntities** (`TLDrawableCollection`): the drawables I contain.
 "
 Class {
 	#name : 'TLEntitiesGroup',
@@ -210,7 +212,7 @@ TLEntitiesGroup >> ifEmpty: aBlockClosure ifNotEmpty: aBlockClosure2 [
 	^ self collection ifEmpty: aBlockClosure ifNotEmpty: aBlockClosure2
 ]
 
-{ #category : 'test' }
+{ #category : 'testing' }
 TLEntitiesGroup >> includes: aTLDrawable [
 	^ self telescopeEntities includes: aTLDrawable
 ]
@@ -228,12 +230,12 @@ TLEntitiesGroup >> initialize [
 	sortingStrategy := TLKeepingOrderStrategy new
 ]
 
-{ #category : 'test' }
+{ #category : 'testing' }
 TLEntitiesGroup >> isEmpty [
 	^ self telescopeEntities isEmpty
 ]
 
-{ #category : 'test' }
+{ #category : 'testing' }
 TLEntitiesGroup >> isGroup [
 	^ true
 ]

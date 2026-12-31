@@ -50,7 +50,7 @@ TLNameCloud >> buildVisualization [
 		layout: (TLLinearLayout ratio: 16/9)
 ]
 
-{ #category : 'accessing' }
+{ #category : 'entities' }
 TLNameCloud >> entities [
 	^ entities
 ]

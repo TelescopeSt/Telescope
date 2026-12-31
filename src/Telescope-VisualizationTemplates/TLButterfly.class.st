@@ -28,7 +28,7 @@ Class {
 	#package : 'Telescope-VisualizationTemplates'
 }
 
-{ #category : 'instance-creation' }
+{ #category : 'instance creation' }
 TLButterfly class >> mainEntity: anEntity [
 	^ self new
 		mainEntity: anEntity;

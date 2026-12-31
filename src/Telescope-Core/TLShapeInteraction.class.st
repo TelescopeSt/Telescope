@@ -1,12 +1,11 @@
 "
-A TLShapeInteraction is an interaction that will create a right-clickable shape that will execute an action on click.
+A TLShapeInteraction is an interaction that will create a shape next to the drawable. This shape executes the action when it is triggered.
 
-Instance Variables
-	shapeManager:		<Object>
+## Variables
 
-shapeManager
-	- xxxxx
+### Instance variables
 
+- **shapeTrigger** (`TLShapeTrigger`): the shape displayed next to the drawable, with its style and its interactions.
 "
 Class {
 	#name : 'TLShapeInteraction',
@@ -40,7 +39,7 @@ TLShapeInteraction >> isGraphicallyRepresented [
 	^ true
 ]
 
-{ #category : 'private' }
+{ #category : 'accessing' }
 TLShapeInteraction >> kind [
 	^ #shape
 ]

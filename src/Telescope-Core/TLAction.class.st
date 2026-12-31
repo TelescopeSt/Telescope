@@ -19,7 +19,7 @@ Class {
 	#tag : 'Actions'
 }
 
-{ #category : 'accessing' }
+{ #category : 'instance creation' }
 TLAction class >> condition: aConditionBlock [
 	^ self new condition: aConditionBlock; yourself
 ]

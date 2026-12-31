@@ -1,36 +1,14 @@
 "
 A TLConnector is the abstract class for a connector able to display a Telescope visualization.
 
-Instance Variables
-	menuInteractionByDrawable:		<Object>
-	nestByParent:		<Object>
-	shapeByDrawable:		<Object>
-	shapeByLegendItem:		<Object>
-	shapeInteractionByDrawable:		<Object>
-	view:		<Object>
-	viewMorph:		<Object>
+## Variables
 
-menuInteractionByDrawable
-	- xxxxx
+### Instance variables
 
-nestByParent
-	- xxxxx
-
-shapeByDrawable
-	- xxxxx
-
-shapeByLegendItem
-	- xxxxx
-
-shapeInteractionByDrawable
-	- xxxxx
-
-view
-	- xxxxx
-
-viewMorph
-	- xxxxx
-
+- **interactionsByDrawable** (`Dictionary of TLDrawable to OrderedCollection of TLInteraction`): the interactions generated for each drawable.
+- **menuInteractionByDrawable** (`Dictionary`): the menu generated for each drawable that has menu interactions.
+- **shapeByDrawable** (`Dictionary`): the graphical element of the visualization framework that represents each drawable.
+- **triggerForInteractionAndDrawable** (`Dictionary of Association to TLShapeTrigger`): the trigger displayed for each pair of a shape interaction and a drawable.
 "
 Class {
 	#name : 'TLConnector',

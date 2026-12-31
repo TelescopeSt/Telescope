@@ -1,3 +1,6 @@
+"
+I am the filter of the demos about styles.
+"
 Class {
 	#name : 'TLStyleDemoFilter',
 	#superclass : 'TLAbstractDemoFilter',

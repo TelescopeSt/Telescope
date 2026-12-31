@@ -1,5 +1,5 @@
 "
-A TLEntities is the superclass for every classes that will represent a telescope entity; a thing able to be displayed and to have interactions...
+A TLDrawable is the superclass for every classes that will represent a telescope entity; a thing able to be displayed and to have interactions...
 
 "
 Class {
@@ -193,7 +193,7 @@ TLDrawable >> isGroup [
 	^ false
 ]
 
-{ #category : 'accessing' }
+{ #category : 'testing' }
 TLDrawable >> isLayoutApplicationRequired [
 	^ isLayoutApplicationRequired
 ]
@@ -213,7 +213,7 @@ TLDrawable >> isSimpleNode [
 	^ false
 ]
 
-{ #category : 'accessing' }
+{ #category : 'testing' }
 TLDrawable >> isUpdateRequired [
 	^ isUpdateRequired
 ]
@@ -223,7 +223,7 @@ TLDrawable >> isUpdateRequired: aBoolean [
 	isUpdateRequired := aBoolean
 ]
 
-{ #category : 'accessing' }
+{ #category : 'testing' }
 TLDrawable >> isVisible [
 	^ isVisible and: [ self parent isNil ifTrue: [ true ] ifFalse: [self parent isVisible] ]
 ]

@@ -10,7 +10,7 @@ Class {
 	#tag : 'Shape'
 }
 
-{ #category : 'instance creation' }
+{ #category : 'accessing' }
 TLStar class >> polygonPoints [
 	"A star with five branches, alternating the points of the branches and the inner points, stretched so that it touches the sides of the [-1, 1] box"
 

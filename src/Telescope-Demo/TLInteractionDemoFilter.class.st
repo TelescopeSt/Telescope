@@ -1,3 +1,6 @@
+"
+I am the filter of the demos about interactions.
+"
 Class {
 	#name : 'TLInteractionDemoFilter',
 	#superclass : 'TLAbstractDemoFilter',

@@ -14,7 +14,7 @@ Public API and Key Messages
 Examples
 --------------------
 
-	 TLProjectMap version: ConfigurationOfTelescope project development
+	 TLProjectMap version: BaselineOfTelescope project version
  
 Internal Representation and Key Implementation Points.
 --------------------

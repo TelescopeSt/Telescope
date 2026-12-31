@@ -34,7 +34,7 @@ Class {
 	#tag : 'Model-Legend'
 }
 
-{ #category : 'generation' }
+{ #category : 'private-connector' }
 TLNodeBorderColorLegendEntry >> generateWith: aTLCytoscapeConnector [
 	^ aTLCytoscapeConnector generateNodeBorderColorLegendEntry: self
 ]

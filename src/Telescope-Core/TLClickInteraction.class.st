@@ -15,7 +15,7 @@ TLClickInteraction >> generateWith: aTLConnector on: aTLDrawable targeting: aTar
 	aTLConnector generateClickInteraction: self onDrawable: aTLDrawable targetingDrawable: aTargetDrawable
 ]
 
-{ #category : 'accessor' }
+{ #category : 'accessing' }
 TLClickInteraction >> kind [
 	^ #click
 ]
