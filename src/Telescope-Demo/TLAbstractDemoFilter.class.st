@@ -15,3 +15,9 @@ Class {
 TLAbstractDemoFilter class >> filterSymbol [
 	^ self subclassResponsibility 
 ]
+
+{ #category : 'testing' }
+TLAbstractDemoFilter class >> isAbstract [
+
+	^ self == TLAbstractDemoFilter
+]

@@ -16,6 +16,14 @@ TLConnectable class >> isAbstract [
 	^ self = TLConnectable
 ]
 
+{ #category : 'adding' }
+TLConnectable >> addChild: aTLDrawable [
+
+	"Add a drawable to my children. A simple node has to become a composite node first"
+
+	self subclassResponsibility
+]
+
 { #category : 'accessing' }
 TLConnectable >> allConnections [
 	^ self subclassResponsibility

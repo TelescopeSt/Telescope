@@ -13,6 +13,12 @@ Class {
 }
 
 { #category : 'testing' }
+TLViewConnector class >> isAbstract [
+
+	^ self == TLViewConnector
+]
+
+{ #category : 'testing' }
 TLViewConnector class >> isRealConnector [
 	^ self ~= TLViewConnector
 ]

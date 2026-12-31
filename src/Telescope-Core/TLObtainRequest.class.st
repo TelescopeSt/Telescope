@@ -24,6 +24,12 @@ TLObtainRequest >> compositeRecursively [
 	^ TLCompositeRecursiveRequest source: self
 ]
 
+{ #category : 'iterating' }
+TLObtainRequest >> from: aCollection select: aBlock into: aSelection [
+
+	aSelection addAll: (aCollection select: aBlock)
+]
+
 { #category : 'scope' }
 TLObtainRequest >> groupRecursively [
 	^ TLGroupRecursiveRequest source: self

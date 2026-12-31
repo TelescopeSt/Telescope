@@ -27,6 +27,14 @@ TLClientAction class >> scriptDSL: anObject [
 		yourself
 ]
 
+{ #category : 'action' }
+TLClientAction >> actionOn: aTLDrawable [
+
+	"The client executes the action, not the image"
+
+	self shouldNotImplement
+]
+
 { #category : 'sugar' }
 TLClientAction >> onMouseClick [
 	^ TLClickInteraction new

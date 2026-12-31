@@ -16,6 +16,12 @@ TLRequestStrategy class >> ignoreVisibility [
 	^ true
 ]
 
+{ #category : 'testing' }
+TLRequestStrategy class >> isAbstract [
+
+	^ self == TLRequestStrategy
+]
+
 { #category : 'strategy' }
 TLRequestStrategy class >> validate: aDrawable [
 	^ self subclassResponsibility

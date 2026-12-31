@@ -106,6 +106,15 @@ TLObtainRequestTest >> testObtainNodesFromVisualization [
 ]
 
 { #category : 'tests' }
+TLObtainRequestTest >> testObtainNodesWithSelf [
+
+	self assertCollection: group obtain withSelf nodes hasSameElements: {
+			groupSimpleNode.
+			group }.
+	self assert: group obtain withSelf nodes size equals: 2
+]
+
+{ #category : 'tests' }
 TLObtainRequestTest >> testObtainRecursivelyAll [
 	self assert: collection obtain recursively all size equals: 7
 ]

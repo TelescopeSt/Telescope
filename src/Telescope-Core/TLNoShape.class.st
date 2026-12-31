@@ -9,3 +9,10 @@ Class {
 	#package : 'Telescope-Core',
 	#tag : 'Shape'
 }
+
+{ #category : 'accessing' }
+TLNoShape class >> polygonPoints [
+	"There is no shape to draw"
+
+	^ self shouldNotImplement
+]

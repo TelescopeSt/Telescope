@@ -9,6 +9,12 @@ Class {
 	#tag : 'Strategies'
 }
 
+{ #category : 'testing' }
+TLLayoutNewLineStrategy class >> isAbstract [
+
+	^ self == TLLayoutNewLineStrategy
+]
+
 { #category : 'preparation' }
 TLLayoutNewLineStrategy >> prepareFor: aGroup onLayout: aLayout [
 	"By default do nothing"

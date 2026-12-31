@@ -31,6 +31,12 @@ TLConnector class >> default [
 ]
 
 { #category : 'testing' }
+TLConnector class >> isAbstract [
+
+	^ self == TLConnector
+]
+
+{ #category : 'testing' }
 TLConnector class >> isRealConnector [
 	^ self ~= TLConnector
 ]
@@ -824,4 +830,18 @@ TLConnector >> updateVisualization: aTLVisualization [
 	self updateGroup: aTLVisualization.
 	aTLVisualization legend updateWith: self.
 	self updateViewForVisualization: aTLVisualization
+]
+
+{ #category : 'accessing' }
+TLConnector >> view [
+	"Answer the view in which the connector draws the visualization"
+
+	^ self subclassResponsibility
+]
+
+{ #category : 'accessing' }
+TLConnector >> view: aView [
+	"Set the view in which the connector draws the visualization"
+
+	self subclassResponsibility
 ]

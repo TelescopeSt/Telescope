@@ -59,6 +59,13 @@ TLPopUpAction >> regularActionOn: aTLSimpleNode [
 	self flag: 'Only supported with Cytoscape on web now and managed by client side'
 ]
 
+{ #category : 'action' }
+TLPopUpAction >> reverseActionOn: aTLDrawable [
+	"There is nothing to do: the connector hides the pop up itself"
+
+	
+]
+
 { #category : 'accessing' }
 TLPopUpAction >> textBlock [
 	^ textBlock
