@@ -56,5 +56,5 @@ TLDistributionMapContainerSortingStrategy >> vectorDescription: aTLNode forDimen
 
 	| entityProps |
 	entityProps := (self innerEntitiesBlock value: aTLNode entity) collect: [ :inner | self property value: inner ].
-	^ dimensions collect: [ :dimension | (entityProps select: [ :property | property = dimension ]) size ]
+	^ dimensions collect: [ :dimension | entityProps count: [ :property | property = dimension ] ]
 ]

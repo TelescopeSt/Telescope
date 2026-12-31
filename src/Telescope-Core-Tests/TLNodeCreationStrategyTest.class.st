@@ -17,8 +17,9 @@ TLNodeCreationStrategyTest >> setUp [
 
 { #category : 'tests' }
 TLNodeCreationStrategyTest >> testCompositePropertyFillingAddADefaultChildrenNodeCreationStrategy [
+
 	strategy compositeProperty: #whatever.
-	self assert: strategy childrenStrategy notNil.
+	self assert: strategy childrenStrategy isNotNil
 ]
 
 { #category : 'tests' }

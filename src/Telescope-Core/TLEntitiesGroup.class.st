@@ -242,9 +242,10 @@ TLEntitiesGroup >> isGroup [
 
 { #category : 'accessing' }
 TLEntitiesGroup >> layout [
-	^ (self parent notNil and: [ self parent isNode ])
-		ifTrue: [ self effectiveStyleSheet obtainValue: #layout forEntity: self parent entity inNode: self parent ]
-		ifFalse: [ self effectiveStyleSheet layout ]
+
+	^ (self parent isNotNil and: [ self parent isNode ])
+		  ifTrue: [ self effectiveStyleSheet obtainValue: #layout forEntity: self parent entity inNode: self parent ]
+		  ifFalse: [ self effectiveStyleSheet layout ]
 ]
 
 { #category : 'accessing' }
@@ -287,7 +288,8 @@ TLEntitiesGroup >> nodeCreationStrategy: anObject [
 
 { #category : 'testing' }
 TLEntitiesGroup >> notEmpty [
-	^ self collection notEmpty.
+
+	^ self collection isNotEmpty
 ]
 
 { #category : 'enumeration' }

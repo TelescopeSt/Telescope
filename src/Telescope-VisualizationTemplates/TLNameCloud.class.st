@@ -164,6 +164,6 @@ TLNameCloud >> wordsInCamelCase: aString [
 			(self startsWordIn: aString at: index) ifTrue: [
 					words add: (aString copyFrom: start to: index - 1).
 					start := index ] ].
-	aString isEmpty ifFalse: [ words add: (aString copyFrom: start to: aString size) ].
+	aString ifNotEmpty: [ words add: (aString copyFrom: start to: aString size) ].
 	^ words
 ]

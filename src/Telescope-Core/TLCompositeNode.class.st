@@ -94,13 +94,12 @@ TLCompositeNode >> becomeComposite [
 
 { #category : 'accessing' }
 TLCompositeNode >> childrenGroup [
-	childrenGroup isEmpty
-		ifTrue: [ 
+
+	<ignoreChanelCleaners: #( ChanelEmptyConditionalSimplifierCleaner )>
+	childrenGroup isEmpty ifTrue: [
 			[ self createChildrenNodes ]
 				on: TLNoChildrenPropertyException , TLCompositeChildrenAlreadyGeneratedException
-				do: [ 
-					"Those cases are managed and so can happen"
-					 ] ].
+				do: [ "Those cases are managed and so can happen" ] ].
 	^ childrenGroup
 ]
 
@@ -195,6 +194,8 @@ TLCompositeNode >> generateWith: aGenerator [
 
 { #category : 'testing' }
 TLCompositeNode >> hasChildren [
+
+	<ignoreChanelCleaners: #( ChanelMethodAliasesCleaner )>
 	^ self childrenGroup notEmpty
 ]
 

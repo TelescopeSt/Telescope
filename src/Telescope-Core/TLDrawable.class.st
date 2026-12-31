@@ -225,7 +225,11 @@ TLDrawable >> isUpdateRequired: aBoolean [
 
 { #category : 'testing' }
 TLDrawable >> isVisible [
-	^ isVisible and: [ self parent isNil ifTrue: [ true ] ifFalse: [self parent isVisible] ]
+
+	^ isVisible and: [
+			  self parent
+				  ifNil: [ true ]
+				  ifNotNil: [ self parent isVisible ] ]
 ]
 
 { #category : 'accessing' }
