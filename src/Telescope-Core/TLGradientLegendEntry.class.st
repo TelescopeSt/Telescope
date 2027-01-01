@@ -19,7 +19,7 @@ TLGradientLegendEntry class >> description: aDescription gradient: aGradient [
 		yourself
 ]
 
-{ #category : 'generation' }
+{ #category : 'private-connector' }
 TLGradientLegendEntry >> generateWith: aTLCytoscapeConnector [ 
 	^ aTLCytoscapeConnector generateTLGradientLegendEntry: self
 ]

@@ -15,7 +15,8 @@ Class {
 
 { #category : 'testing' }
 TLSortingStrategy class >> isAbstract [
-	^ self = TLSortingBlockStrategy
+
+	^ self == TLSortingStrategy
 ]
 
 { #category : 'sorting' }

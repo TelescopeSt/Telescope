@@ -1,20 +1,14 @@
 "
-A TLExpandCollapseChildNodeAction is an action that will expand the Node using a property to create children. By default all new nodes will be added in node's parent group but you can specify the destination group.
+A TLExpandCollapseNodesAction is an action that will expand the Node using a property to create children. By default all new nodes will be added in node's parent group but you can specify the destination group.
 
-Instance Variables
-	nodeState:		<Object>
-	parentToChildren:		<Object>
-	property:		<Object>
+## Variables
 
-nodeState
-	- xxxxx
+### Instance variables
 
-parentToChildren
-	- xxxxx
-
-property
-	- xxxxx
-
+- **destinationGroup** (`TLEntitiesGroup` or `BlockClosure`): the group of the new nodes, or a block that answers it from an entity. When it is `nil`, the new nodes go in the group of the expanded node.
+- **expandToOrigin** (`Boolean`): true to connect the new nodes to the expanded node instead of the opposite.
+- **parentToChildren** (`Dictionary of TLAbstractNode to TLDrawableCollection`): the nodes created by each expanded node, to remove them when it collapses.
+- **property** (`Symbol` or `BlockClosure`): answers the entities to show from the entity of the node.
 "
 Class {
 	#name : 'TLExpandCollapseNodesAction',
@@ -30,14 +24,14 @@ Class {
 	#tag : 'Actions'
 }
 
-{ #category : 'accessing' }
+{ #category : 'instance creation' }
 TLExpandCollapseNodesAction class >> property: aBlockOrProperty [
 	^ self new
 		property: aBlockOrProperty;
 		yourself
 ]
 
-{ #category : 'accessing' }
+{ #category : 'instance creation' }
 TLExpandCollapseNodesAction class >> property: aBlockOrProperty destinationGroup: aTLGroup [
 	^ (self property: aBlockOrProperty)
 		destinationGroup: aTLGroup;

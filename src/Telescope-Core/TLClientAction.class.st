@@ -1,3 +1,14 @@
+"
+I am an action executed on the client side, by the web browser that displays the visualization, without a call to the image. My interactions are created with the messages `#onMouseClick`, `#onMouseOver` and the similar ones.
+
+I only work with the Cytoscape connector: it is the one that defines `TLClientEvent`, the events that I use.
+
+## Variables
+
+### Instance variables
+
+- **scriptDSL** (`Object`): the script that the client executes.
+"
 Class {
 	#name : 'TLClientAction',
 	#superclass : 'TLDrawableAction',
@@ -9,11 +20,19 @@ Class {
 	#tag : 'Actions'
 }
 
-{ #category : 'accessing' }
+{ #category : 'instance creation' }
 TLClientAction class >> scriptDSL: anObject [
 	^ self new
 		scriptDSL: anObject;
 		yourself
+]
+
+{ #category : 'action' }
+TLClientAction >> actionOn: aTLDrawable [
+
+	"The client executes the action, not the image"
+
+	self shouldNotImplement
 ]
 
 { #category : 'sugar' }
@@ -90,7 +109,7 @@ TLClientAction >> scriptDSL: anObject [
 	scriptDSL := anObject
 ]
 
-{ #category : 'as yet unclassified' }
+{ #category : 'accessing' }
 TLClientAction >> scriptDSLAsJs [
 	^ self scriptDSL 
 ]

@@ -10,8 +10,9 @@ Class {
 		'left',
 		'right'
 	],
-	#category : 'Telescope-VisualizationTemplates',
-	#package : 'Telescope-VisualizationTemplates'
+	#category : 'Telescope-VisualizationTemplates-Algorithms',
+	#package : 'Telescope-VisualizationTemplates',
+	#tag : 'Algorithms'
 }
 
 { #category : 'private' }

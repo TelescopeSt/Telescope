@@ -1,14 +1,11 @@
 "
-A TLNodeCollection is a collection of drawable that provides in addition to the usual Collection API, all the telescope API about connecting...
+A TLDrawableCollection is a collection of drawable that provides in addition to the usual Collection API, all the telescope API about connecting...
 "
 Class {
 	#name : 'TLDrawableCollection',
 	#superclass : 'OrderedCollection',
 	#traits : 'TTLConnectable - {#connectTo:. #connectIfNotTo:. #connectTo:entity:} + TTLDrawableCollection',
 	#classTraits : 'TTLConnectable classTrait + TTLDrawableCollection classTrait',
-	#instVars : [
-		'sortingStrategy'
-	],
 	#category : 'Telescope-Core-Model',
 	#package : 'Telescope-Core',
 	#tag : 'Model'
@@ -77,11 +74,6 @@ TLDrawableCollection >> nodesCollect: aBlock [
 TLDrawableCollection >> nodesDo: aBlock [
 	^ self
 		select: #isNode thenDo: aBlock
-]
-
-{ #category : 'removing' }
-TLDrawableCollection >> removeAllConnections [
-	self allNodesRecursivelyDo: #removeAllConnections
 ]
 
 { #category : 'style' }

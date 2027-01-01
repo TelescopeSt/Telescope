@@ -9,7 +9,7 @@ Class {
 	#tag : 'Shape'
 }
 
-{ #category : 'instance creation' }
+{ #category : 'accessing' }
 TLLabel class >> polygonPoints [
 	^ {(-1 @ 0.7).
 	(0.5 @ 0.7).

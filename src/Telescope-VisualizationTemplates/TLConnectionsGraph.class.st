@@ -15,11 +15,12 @@ Class {
 		'connectionProperty',
 		'edgeDirection'
 	],
-	#category : 'Telescope-VisualizationTemplates',
-	#package : 'Telescope-VisualizationTemplates'
+	#category : 'Telescope-VisualizationTemplates-Visualizations',
+	#package : 'Telescope-VisualizationTemplates',
+	#tag : 'Visualizations'
 }
 
-{ #category : 'instance-creation' }
+{ #category : 'instance creation' }
 TLConnectionsGraph class >> root: aRootElement elements: aCollection flowDirection: aSymbol [
 	^ self new rootElement: aRootElement; elements: aCollection; rootLeftMost: aSymbol
 ]

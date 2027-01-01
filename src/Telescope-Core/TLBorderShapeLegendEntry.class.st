@@ -16,7 +16,7 @@ TLBorderShapeLegendEntry class >> description: aString shape: aShape [
 		yourself
 ]
 
-{ #category : 'generation' }
+{ #category : 'private-connector' }
 TLBorderShapeLegendEntry >> generateWith: aTLConnector [
 	^ aTLConnector generateTLBorderShapeLegendEntry: self
 ]

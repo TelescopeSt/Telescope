@@ -5,8 +5,9 @@ A TLDemos class is a class regrouping all the demos of Telescope on the class si
 Class {
 	#name : 'TLDemos',
 	#superclass : 'TLObject',
-	#category : 'Telescope-Demo',
-	#package : 'Telescope-Demo'
+	#category : 'Telescope-Demo-Demos',
+	#package : 'Telescope-Demo',
+	#tag : 'Demos'
 }
 
 { #category : 'accessing' }
@@ -118,6 +119,7 @@ TLDemos class >> exampleChangingLayout [
 
 { #category : 'demos' }
 TLDemos class >> exampleCompositeExploringHierarchy [
+
 	<script: 'self exampleCompositeExploringHierarchy open'>
 	<tlDescription: 'The subclasses of Collection as composite nodes which contain their own subclasses. Click a composite node to expand or collapse it.'>
 	<tlFilter: #layout>
@@ -128,22 +130,21 @@ TLDemos class >> exampleCompositeExploringHierarchy [
 		beRecursive;
 		compositeProperty: #subclasses.
 	visualization styleSheet
-		childrenLayout:
-			((TLLinearLayout maximumDimension: 1200)
-				horizontalGap: 30;
-				verticalGap: 60;
-				yourself);
+		childrenLayout: ((TLLinearLayout maximumDimension: 1200)
+				 horizontalGap: 30;
+				 verticalGap: 60;
+				 yourself);
 		nodeLabel: #asString;
-		nodeLabelPosition: [ :e :n | 
-			n hasChildrenToDisplay
-				ifTrue: [ #bottom ]
-				ifFalse: [ #inside ] ];
+		nodeLabelPosition: [ :e :n |
+				n hasChildrenToDisplay
+					ifTrue: [ #bottom ]
+					ifFalse: [ #inside ] ];
 		width: 250;
 		compositeExpandedByDefault: true;
-		backgroundColor: [ :class | 
-			class subclasses isNotEmpty
-				ifTrue: [ MDLColor teal alpha: 0.3 ]
-				ifFalse: [ MDLColor white ] ].
+		backgroundColor: [ :class |
+				class subclasses
+					ifEmpty: [ MDLColor white ]
+					ifNotEmpty: [ MDLColor teal alpha: 0.3 ] ].
 	visualization addNodeFromEntity: Collection.
 	(visualization addInteraction: TLExpandCollapseCompositeNodeAction onCompositeNodeWithChildren onClick) propagateToChildren.
 	^ visualization
@@ -577,20 +578,20 @@ TLDemos class >> exampleHighlightElements [
 
 { #category : 'demos' }
 TLDemos class >> exampleLabelWrap [
+
 	<script: 'self exampleLabelWrap open'>
 	<tlDescription: 'The ways to display a long label: not wrapped, wrapped by words, wrapped every eight characters, and cut with an ellipsis.'>
 	<tlFilter: #style>
-	| visualization noWrap automaticWrap forcedWrap ellipsis |
+	| visualization automaticWrap forcedWrap ellipsis |
 	visualization := TLVisualization new.
 	visualization styleSheet
 		width: 40;
 		height: 40;
-		layout:
-			((TLLinearLayout perLine: 2)
-				gap: 200;
-				yourself);
+		layout: ((TLLinearLayout perLine: 2)
+				 gap: 200;
+				 yourself);
 		nodeLabel: #yourself position: #top.
-	noWrap := visualization addNodeFromEntity: 'This is a node without wrap'.
+	visualization addNodeFromEntity: 'This is a node without wrap'.
 	automaticWrap := visualization addNodeFromEntity: 'This is a node with an automatic wrap'.
 	automaticWrap styleSheet
 		nodeLabelWrap: 'wrap';

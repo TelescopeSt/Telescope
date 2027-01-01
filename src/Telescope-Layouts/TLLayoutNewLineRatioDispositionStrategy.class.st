@@ -7,8 +7,9 @@ Class {
 	#instVars : [
 		'ratio'
 	],
-	#category : 'Telescope-Layouts',
-	#package : 'Telescope-Layouts'
+	#category : 'Telescope-Layouts-Strategies',
+	#package : 'Telescope-Layouts',
+	#tag : 'Strategies'
 }
 
 { #category : 'instance creation' }

@@ -8,3 +8,10 @@ Class {
 	#package : 'Telescope-Core',
 	#tag : 'Shape'
 }
+
+{ #category : 'accessing' }
+TLCircle class >> polygonPoints [
+	"A circle is not a polygon"
+
+	^ self shouldNotImplement
+]

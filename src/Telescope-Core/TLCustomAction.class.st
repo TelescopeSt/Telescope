@@ -19,7 +19,7 @@ Class {
 	#tag : 'Actions'
 }
 
-{ #category : 'accessing' }
+{ #category : 'instance creation' }
 TLCustomAction class >> block: anActionBlock [
 	^ self new actionBlock: anActionBlock 
 ]

@@ -12,7 +12,7 @@ Class {
 	#tag : 'Actions'
 }
 
-{ #category : 'accessing' }
+{ #category : 'instance creation' }
 TLCustomWithParameterAction class >> block: anActionBlockWithTwoArguments [
 	^ self new block: anActionBlockWithTwoArguments 
 ]

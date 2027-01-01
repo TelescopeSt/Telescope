@@ -1,3 +1,6 @@
+"
+I am a dynamic legend entry to describe the background colors of the nodes. I am created by `TLLegend>>#backgroundDescription:forNodes:`.
+"
 Class {
 	#name : 'TLNodeBackgroundLegendEntry',
 	#superclass : 'TLDynamicLegendEntry',
@@ -6,7 +9,7 @@ Class {
 	#tag : 'Model-Legend'
 }
 
-{ #category : 'generation' }
+{ #category : 'private-connector' }
 TLNodeBackgroundLegendEntry >> generateWith: aTLCytoscapeConnector [ 
 	^ aTLCytoscapeConnector generateNodeBackgroundLegendEntry: self.
 ]

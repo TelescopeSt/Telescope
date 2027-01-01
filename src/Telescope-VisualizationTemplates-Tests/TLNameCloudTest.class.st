@@ -4,8 +4,9 @@ I test how the words of the name cloud are reduced to their stem.
 Class {
 	#name : 'TLNameCloudTest',
 	#superclass : 'TestCase',
-	#category : 'Telescope-VisualizationTemplates-Tests',
-	#package : 'Telescope-VisualizationTemplates-Tests'
+	#category : 'Telescope-VisualizationTemplates-Tests-Visualizations',
+	#package : 'Telescope-VisualizationTemplates-Tests',
+	#tag : 'Visualizations'
 }
 
 { #category : 'tests' }

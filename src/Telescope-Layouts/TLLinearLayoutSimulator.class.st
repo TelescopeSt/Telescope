@@ -7,11 +7,12 @@ Class {
 	#instVars : [
 		'totalDimension'
 	],
-	#category : 'Telescope-Layouts',
-	#package : 'Telescope-Layouts'
+	#category : 'Telescope-Layouts-Layouts',
+	#package : 'Telescope-Layouts',
+	#tag : 'Layouts'
 }
 
-{ #category : 'accessing' }
+{ #category : 'initialization' }
 TLLinearLayoutSimulator >> initialize [
 	super initialize.
 	self totalDimension: 0@0

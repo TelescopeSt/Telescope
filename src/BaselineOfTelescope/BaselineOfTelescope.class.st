@@ -8,7 +8,7 @@ Class {
 	#package : 'BaselineOfTelescope'
 }
 
-{ #category : 'baseline' }
+{ #category : 'baselines' }
 BaselineOfTelescope >> baseline: spec [
 	<baseline>
 	spec

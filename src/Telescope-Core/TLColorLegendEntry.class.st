@@ -29,7 +29,7 @@ TLColorLegendEntry >> color: anObject [
 	color := anObject
 ]
 
-{ #category : 'generation' }
+{ #category : 'private-connector' }
 TLColorLegendEntry >> generateWith: aTLConnector [
 	^ aTLConnector generateTLColorLegendEntry: self
 ]

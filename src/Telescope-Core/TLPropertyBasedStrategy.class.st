@@ -38,7 +38,7 @@ TLPropertyBasedStrategy >> initialize [
 	self ascending
 ]
 
-{ #category : 'accessing' }
+{ #category : 'testing' }
 TLPropertyBasedStrategy >> isAscending [
 	^ isAscending
 ]

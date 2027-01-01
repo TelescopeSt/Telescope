@@ -8,8 +8,9 @@ Class {
 		'entities',
 		'nameProperty'
 	],
-	#category : 'Telescope-VisualizationTemplates',
-	#package : 'Telescope-VisualizationTemplates'
+	#category : 'Telescope-VisualizationTemplates-Visualizations',
+	#package : 'Telescope-VisualizationTemplates',
+	#tag : 'Visualizations'
 }
 
 { #category : 'accessing' }
@@ -50,7 +51,7 @@ TLNameCloud >> buildVisualization [
 		layout: (TLLinearLayout ratio: 16/9)
 ]
 
-{ #category : 'accessing' }
+{ #category : 'entities' }
 TLNameCloud >> entities [
 	^ entities
 ]
@@ -163,6 +164,6 @@ TLNameCloud >> wordsInCamelCase: aString [
 			(self startsWordIn: aString at: index) ifTrue: [
 					words add: (aString copyFrom: start to: index - 1).
 					start := index ] ].
-	aString isEmpty ifFalse: [ words add: (aString copyFrom: start to: aString size) ].
+	aString ifNotEmpty: [ words add: (aString copyFrom: start to: aString size) ].
 	^ words
 ]

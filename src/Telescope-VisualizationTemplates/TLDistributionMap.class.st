@@ -3,24 +3,15 @@ A TLDistributionMap is a visualization where the user specify a collection of co
 
 Containers are put in the containers group (self > #containers)
 
-Instance Variables
-	colorToProperty:		<Object>
-	containerEntities:		<Object>
-	innerEntities:		<Object>
-	property:		<Object>
+## Variables
 
-colorToProperty
-	- xxxxx
+### Instance variables
 
-containerEntities
-	- xxxxx
-
-innerEntities
-	- xxxxx
-
-property
-	- xxxxx
-
+- **containerEntities** (`Collection`): the entities represented by the big boxes.
+- **innerEntitiesPopupBlock** (`Symbol` or `BlockClosure`): answers the text of the pop up of an inner entity. It is `#asString` by default.
+- **innerEntitiesSelector** (`Symbol` or `BlockClosure`): answers the inner entities of a container.
+- **property** (`Symbol` or `BlockClosure`): answers the value of an inner entity that gives its color.
+- **propertySortingBlock** (`BlockClosure`): sorts two values of the property to place the inner entities. When it is `nil`, they are sorted with the property itself.
 "
 Class {
 	#name : 'TLDistributionMap',
@@ -32,11 +23,12 @@ Class {
 		'propertySortingBlock',
 		'innerEntitiesSelector'
 	],
-	#category : 'Telescope-VisualizationTemplates',
-	#package : 'Telescope-VisualizationTemplates'
+	#category : 'Telescope-VisualizationTemplates-Visualizations',
+	#package : 'Telescope-VisualizationTemplates',
+	#tag : 'Visualizations'
 }
 
-{ #category : 'creation' }
+{ #category : 'instance creation' }
 TLDistributionMap class >> containerEntities: aCollectionOfEntities innerEntities: innerEntitiesPropertyOrBlock property: legendProperty [
 	^ self new
 		containerEntities: aCollectionOfEntities;

@@ -4,8 +4,9 @@ Class {
 	#instVars : [
 		'strategy'
 	],
-	#category : 'Telescope-Layouts-Tests',
-	#package : 'Telescope-Layouts-Tests'
+	#category : 'Telescope-Layouts-Tests-Strategies',
+	#package : 'Telescope-Layouts-Tests',
+	#tag : 'Strategies'
 }
 
 { #category : 'tests' }

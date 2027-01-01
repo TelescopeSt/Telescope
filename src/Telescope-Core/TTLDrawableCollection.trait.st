@@ -162,7 +162,10 @@ TTLDrawableCollection >> obtain [
 
 { #category : 'sugar' }
 TTLDrawableCollection >> parentNodes [
-	^ self collection select: [ :drawable | drawable parentNode notNil ] thenCollect: #parentNode
+
+	^ self collection
+		  select: [ :drawable | drawable parentNode isNotNil ]
+		  thenCollect: #parentNode
 ]
 
 { #category : 'removing' }

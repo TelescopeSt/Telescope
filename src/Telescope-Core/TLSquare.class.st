@@ -9,7 +9,7 @@ Class {
 	#tag : 'Shape'
 }
 
-{ #category : 'instance creation' }
+{ #category : 'accessing' }
 TLSquare class >> polygonPoints [
 
 	^ {

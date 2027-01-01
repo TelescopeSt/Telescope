@@ -1,5 +1,5 @@
 "
-A TLMooseOverInteraction is an interaction that will execute the action when the mouse is over the drawable. It will also execute it a second time when mouse will leave the drawable. Consequently the action must be a TLReversibleAction
+A TLMouseOverInteraction is an interaction that will execute the action when the mouse is over the drawable. It will also reverse the action when the mouse will leave the drawable. Consequently the action must be a TLReversibleNodeAction, or a TLCustomAction with a reverse block if something has to be done when the mouse leaves.
 
 "
 Class {
@@ -20,7 +20,7 @@ TLMouseOverInteraction >> isMouseOver [
 	^ true
 ]
 
-{ #category : 'accessor' }
+{ #category : 'accessing' }
 TLMouseOverInteraction >> kind [
 	^ 'mouseOver'
 ]

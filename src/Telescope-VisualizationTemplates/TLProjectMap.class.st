@@ -14,7 +14,7 @@ Public API and Key Messages
 Examples
 --------------------
 
-	 TLProjectMap version: ConfigurationOfTelescope project development
+	 TLProjectMap version: BaselineOfTelescope project version
  
 Internal Representation and Key Implementation Points.
 --------------------
@@ -29,8 +29,9 @@ Class {
 	#instVars : [
 		'version'
 	],
-	#category : 'Telescope-VisualizationTemplates',
-	#package : 'Telescope-VisualizationTemplates'
+	#category : 'Telescope-VisualizationTemplates-Visualizations',
+	#package : 'Telescope-VisualizationTemplates',
+	#tag : 'Visualizations'
 }
 
 { #category : 'instance creation' }

@@ -41,7 +41,7 @@ Class {
 	#tag : 'Actions'
 }
 
-{ #category : 'accessing' }
+{ #category : 'instance creation' }
 TLMoveConnectableAction class >> destination: aTLEntitiesGroup [
 	^ self new destinationGroup: aTLEntitiesGroup; yourself
 ]

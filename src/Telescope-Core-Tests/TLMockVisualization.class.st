@@ -9,7 +9,7 @@ Class {
 	#tag : 'Utils'
 }
 
-{ #category : 'as yet unclassified' }
+{ #category : 'building' }
 TLMockVisualization class >> create [
 	^ self new createVisu
 ]

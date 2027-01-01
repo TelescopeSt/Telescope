@@ -126,16 +126,13 @@ TLNodeCreationStrategy >> createNodeFromEntity: anEntity [
 
 { #category : 'node-creation' }
 TLNodeCreationStrategy >> customizeNode: node [
-	(node isComposite and: self compositeChildrenLayout notNil)
-		ifTrue: [ node childrenLayout: self compositeChildrenLayout ].
-	self nodeStyle
-		ifNotNil: [ node
-				addStyle:
-					(self nodeStyle isBlock
-						ifTrue: [ self nodeStyle cull: node entity cull: node ]
-						ifFalse: self nodeStyle) ].
-	(node isComposite and: self childrenSortingStrategy notNil)
-		ifTrue: [ node childrenGroup sortingStrategy: self childrenSortingStrategy ]
+
+	(node isComposite and: self compositeChildrenLayout isNotNil) ifTrue: [ node childrenLayout: self compositeChildrenLayout ].
+	self nodeStyle ifNotNil: [
+			node addStyle: (self nodeStyle isBlock
+					 ifTrue: [ self nodeStyle cull: node entity cull: node ]
+					 ifFalse: self nodeStyle) ].
+	(node isComposite and: self childrenSortingStrategy isNotNil) ifTrue: [ node childrenGroup sortingStrategy: self childrenSortingStrategy ]
 ]
 
 { #category : 'initialization' }
@@ -157,5 +154,6 @@ TLNodeCreationStrategy >> nodeStyle: anObject [
 
 { #category : 'node-creation' }
 TLNodeCreationStrategy >> requireCompositeCreation [
-	^ self childrenStrategy notNil
+
+	^ self childrenStrategy isNotNil
 ]

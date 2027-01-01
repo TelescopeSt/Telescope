@@ -23,7 +23,7 @@ TLConnectionWithEntity >> entity: anObject [
 	entity := anObject
 ]
 
-{ #category : 'accessing' }
+{ #category : 'testing' }
 TLConnectionWithEntity >> hasEntity [
 	^ true
 ]

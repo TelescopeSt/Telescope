@@ -12,7 +12,7 @@ Class {
 	#tag : 'Model-Legend'
 }
 
-{ #category : 'creation' }
+{ #category : 'instance creation' }
 TLBorderColorLegendEntry class >> description: aString color: aColor [
 	^ (self description: aString)
 		color: aColor;
@@ -29,7 +29,7 @@ TLBorderColorLegendEntry >> color: anObject [
 	color := anObject
 ]
 
-{ #category : 'generation' }
+{ #category : 'private-connector' }
 TLBorderColorLegendEntry >> generateWith: aTLConnector [
 	^ aTLConnector generateTLBorderColorLegendEntry: self
 ]

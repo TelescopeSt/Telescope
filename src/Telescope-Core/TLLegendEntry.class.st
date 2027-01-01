@@ -23,3 +23,17 @@ TLLegendEntry >> defaultStyle [
 TLLegendEntry >> isStatic [
 	^ false
 ]
+
+{ #category : 'private-connector' }
+TLLegendEntry >> removeWith: aTLConnector [
+	"The connector removes the whole legend, never one of its entries"
+
+	self shouldNotImplement
+]
+
+{ #category : 'private-connector' }
+TLLegendEntry >> updateWith: aTLConnector [
+	"The connector updates the whole legend, never one of its entries"
+
+	self shouldNotImplement
+]

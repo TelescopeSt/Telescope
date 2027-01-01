@@ -46,6 +46,7 @@ Internal Representation and Key Implementation Points.
 	connectToOrigin:			<aValuable> 		Used to know if the connection should go from the node with the interaction or should go to the node with the interaction.
 	connectionsByNode:		<aDictionary>	Only used internaly, this dictionary keep for each node the connections it created in order to reverse the action.
 	connectionStyle:			<aSymbol>		A style to add to the new connections
+	customizeWith:			<aValuable>		Evaluated with each new connection to customize it, nil when there is nothing to customize.
 	context:					<aCollection>	A collection of nodes that can be connected. It should be view as the scope of the interaction.
 	property:				<aValuable>		This block allow to know which nodes should be connected to the node with the interaction. 
 "
@@ -65,14 +66,14 @@ Class {
 	#tag : 'Actions'
 }
 
-{ #category : 'accessing' }
+{ #category : 'instance creation' }
 TLConnectAction class >> property: aBlockOrProperty [
 	^ self new
 		property: aBlockOrProperty;
 		yourself
 ]
 
-{ #category : 'accessing' }
+{ #category : 'instance creation' }
 TLConnectAction class >> property: aBlockOrProperty context: aTLGroup [
 	^ (self property: aBlockOrProperty)
 		context: aTLGroup;

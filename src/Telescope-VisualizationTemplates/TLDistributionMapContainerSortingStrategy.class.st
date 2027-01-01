@@ -10,8 +10,9 @@ Class {
 	#instVars : [
 		'innerEntitiesBlock'
 	],
-	#category : 'Telescope-VisualizationTemplates',
-	#package : 'Telescope-VisualizationTemplates'
+	#category : 'Telescope-VisualizationTemplates-Strategies',
+	#package : 'Telescope-VisualizationTemplates',
+	#tag : 'Strategies'
 }
 
 { #category : 'instance creation' }
@@ -55,5 +56,5 @@ TLDistributionMapContainerSortingStrategy >> vectorDescription: aTLNode forDimen
 
 	| entityProps |
 	entityProps := (self innerEntitiesBlock value: aTLNode entity) collect: [ :inner | self property value: inner ].
-	^ dimensions collect: [ :dimension | (entityProps select: [ :property | property = dimension ]) size ]
+	^ dimensions collect: [ :dimension | entityProps count: [ :property | property = dimension ] ]
 ]

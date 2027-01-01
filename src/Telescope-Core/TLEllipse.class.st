@@ -9,3 +9,10 @@ Class {
 	#package : 'Telescope-Core',
 	#tag : 'Shape'
 }
+
+{ #category : 'accessing' }
+TLEllipse class >> polygonPoints [
+	"An ellipse is not a polygon"
+
+	^ self shouldNotImplement
+]

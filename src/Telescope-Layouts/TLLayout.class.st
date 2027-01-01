@@ -8,8 +8,9 @@ Class {
 		'angle',
 		'cache'
 	],
-	#category : 'Telescope-Layouts',
-	#package : 'Telescope-Layouts'
+	#category : 'Telescope-Layouts-Layouts',
+	#package : 'Telescope-Layouts',
+	#tag : 'Layouts'
 }
 
 { #category : 'instance creation' }
@@ -30,6 +31,12 @@ TLLayout class >> angle: anAngle [
 { #category : 'instance creation' }
 TLLayout class >> bottomToTop [
 	^ self new bottomToTop
+]
+
+{ #category : 'testing' }
+TLLayout class >> isAbstract [
+
+	^ self == TLLayout
 ]
 
 { #category : 'testing' }

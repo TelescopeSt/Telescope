@@ -4,8 +4,9 @@ Class {
 	#instVars : [
 		'visualization'
 	],
-	#category : 'Telescope-Core-Tests',
-	#package : 'Telescope-Core-Tests'
+	#category : 'Telescope-Core-Tests-Model',
+	#package : 'Telescope-Core-Tests',
+	#tag : 'Model'
 }
 
 { #category : 'running' }

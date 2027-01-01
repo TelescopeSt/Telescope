@@ -10,7 +10,7 @@ Class {
 	#tag : 'Shape'
 }
 
-{ #category : 'instance creation' }
+{ #category : 'accessing' }
 TLRhomboid class >> polygonPoints [
 	^ {(-1 @ 1).
 	(0.7 @ 1).

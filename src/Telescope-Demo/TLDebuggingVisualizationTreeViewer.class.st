@@ -7,8 +7,9 @@ Class {
 	#instVars : [
 		'anotherVisualization'
 	],
-	#category : 'Telescope-Demo',
-	#package : 'Telescope-Demo'
+	#category : 'Telescope-Demo-Demos',
+	#package : 'Telescope-Demo',
+	#tag : 'Demos'
 }
 
 { #category : 'instance creation' }
@@ -45,7 +46,7 @@ TLDebuggingVisualizationTreeViewer >> buildVisualization [
 	self legend backgroundDescription: [ :node | node class asString ]
 ]
 
-{ #category : 'building' }
+{ #category : 'private-connector' }
 TLDebuggingVisualizationTreeViewer >> update [
 	self removeAll.
 	self legend: (TLLegend parent: self).

@@ -19,11 +19,12 @@ Class {
 		'root',
 		'property'
 	],
-	#category : 'Telescope-VisualizationTemplates',
-	#package : 'Telescope-VisualizationTemplates'
+	#category : 'Telescope-VisualizationTemplates-Visualizations',
+	#package : 'Telescope-VisualizationTemplates',
+	#tag : 'Visualizations'
 }
 
-{ #category : 'creation' }
+{ #category : 'instance creation' }
 TLTreeExplorer class >> root: aRootEntity expandProperty: expandPropertyBlockOrSelector [
 	^ self new
 		root: aRootEntity;

@@ -1,8 +1,12 @@
+"
+I am the filter of the demos about layouts.
+"
 Class {
 	#name : 'TLLayoutDemoFilter',
 	#superclass : 'TLAbstractDemoFilter',
-	#category : 'Telescope-Demo',
-	#package : 'Telescope-Demo'
+	#category : 'Telescope-Demo-Filters',
+	#package : 'Telescope-Demo',
+	#tag : 'Filters'
 }
 
 { #category : 'accessing' }

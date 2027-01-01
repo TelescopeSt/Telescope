@@ -1,12 +1,5 @@
 "
 A TLConnectable is an abstract class for connectable entities.
-
-Instance Variables
-	edgeBuilder:		<Object>
-
-edgeBuilder
-	- xxxxx
-
 "
 Class {
 	#name : 'TLConnectable',
@@ -21,6 +14,14 @@ Class {
 { #category : 'testing' }
 TLConnectable class >> isAbstract [
 	^ self = TLConnectable
+]
+
+{ #category : 'adding' }
+TLConnectable >> addChild: aTLDrawable [
+
+	"Add a drawable to my children. A simple node has to become a composite node first"
+
+	self subclassResponsibility
 ]
 
 { #category : 'accessing' }
@@ -53,7 +54,7 @@ TLConnectable >> removeAllConnections [
 	self allConnections do: #removed
 ]
 
-{ #category : 'accessing' }
+{ #category : 'actions' }
 TLConnectable >> removed [
 	self removeAllConnections.
 	super removed

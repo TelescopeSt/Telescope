@@ -4,8 +4,9 @@ I test the single linkage clustering and the order of the leaves of a dendrogram
 Class {
 	#name : 'TLDendrogramTest',
 	#superclass : 'TestCase',
-	#category : 'Telescope-VisualizationTemplates-Tests',
-	#package : 'Telescope-VisualizationTemplates-Tests'
+	#category : 'Telescope-VisualizationTemplates-Tests-Algorithms',
+	#package : 'Telescope-VisualizationTemplates-Tests',
+	#tag : 'Algorithms'
 }
 
 { #category : 'helpers' }
